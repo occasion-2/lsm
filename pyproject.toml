@@ -1,0 +1,20 @@
+[project]
+name = "lsm"
+version = "0.1.0"
+description = "A lightweight Python utility for extracting scan parameters and experimental configuration from ZEISS LSM image files"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "Denis Rukavishnikov"}
+]
+dependencies = [
+    "tifffile>=2026.4.11",
+]
+
+[project.scripts]
+lsm-batch = "lsm.batch_run:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
