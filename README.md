@@ -1,5 +1,7 @@
 # ZEISS LSM Metadata Extractor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20354455.svg)](https://doi.org/10.5281/zenodo.20354455)
+
 A lightweight Python tool for automated extraction of scan metadata and experimental configurations from ZEISS LSM (Laser Scanning Microscope) files. 
 
 This utility is designed for biology and pharmacology research groups to quickly parse microscope metadata (objective, zoom, lasers, pinholes, beam splitters, channels, dimensions, etc.) from `.lsm` files and merge them with external experimental parameters (temperature, pacing rate, fluorescent dyes, buffer solutions, etc.) into clean, structured text templates for downstream analysis.
@@ -139,18 +141,3 @@ Measurements: LV
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Citation
-
-If you use this script to extract and compile metadata for your published biological or cardiovascular studies, please cite it as follows:
-
-```bibtex
-@misc{lsm_extractor_2026,
-  author       = {Denis Rukavishnikov and contributors},
-  title        = {ZEISS LSM Metadata Extractor: Automated metadata compilation for biological scanning microscopy},
-  year         = {2026},
-  publisher    = {GitHub},
-  journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/occasion-2/lsm}}
-}
-```

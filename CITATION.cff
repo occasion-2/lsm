@@ -5,5 +5,6 @@ authors:
   given-names: "Denis"
 title: "ZEISS LSM Metadata Extractor"
 version: "0.1.0"
+doi: "10.5281/zenodo.20354455"
 date-released: 2026-05-23
 url: "https://github.com/occasion-2/lsm"
